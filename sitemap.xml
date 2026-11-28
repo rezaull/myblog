@@ -1,20 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://myblog.pages.dev/</loc>
-    <lastmod>2026-11-28T02:04:55.411Z</lastmod>
+    <loc>https://myblog-6iw.pages.dev/</loc>
+    <lastmod>2026-11-28T02:23:18.987Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://myblog.pages.dev/articles/5-smart-rules-for-buying-reliable-home-meat-mixer/</loc>
+    <loc>https://myblog-6iw.pages.dev/articles/4-smart-rules-for-buying-reliable-home-meat-grinder/</loc>
+    <lastmod>2026-11-28T02:06:06.554Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://myblog-6iw.pages.dev/articles/5-smart-rules-for-buying-reliable-home-meat-mixer/</loc>
     <lastmod>2026-11-28T01:46:57.900Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myblog.pages.dev/category/guides-how-to/</loc>
-    <lastmod>2026-11-28T02:04:55.411Z</lastmod>
+    <loc>https://myblog-6iw.pages.dev/category/guides-how-to/</loc>
+    <lastmod>2026-11-28T02:23:18.987Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

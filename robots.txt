@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /cms-bridge/
 
-Sitemap: https://myblog.pages.dev/sitemap.xml
+Sitemap: https://myblog-6iw.pages.dev/sitemap.xml
