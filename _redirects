@@ -1,0 +1,4 @@
+# Ez Writer Pro - Cloudflare Pages Redirects
+/statistics /stats.html 301
+/statistics/ /stats.html 301
+/stats /stats.html 301

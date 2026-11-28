@@ -1,0 +1,47 @@
+name: Ez Writer Pro - Scheduled Post Publisher
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-due-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout static site repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Publish due scheduled posts
+        id: publish
+        run: node .github/scripts/publish-scheduled.mjs
+
+      - name: Commit & push newly published posts
+        if: steps.publish.outputs.published_count != '0'
+        run: |
+          git config user.name "Ez Writer Pro Scheduler"
+          git config user.email "scheduler@ezwriterpro.local"
+          git add -A
+          git diff --cached --quiet || git commit -m "⏰ Auto-publish ${{ steps.publish.outputs.published_count }} scheduled post(s)"
+          git push origin main
+
+      - name: Optional Direct Deploy to Cloudflare Pages (if CF secrets configured)
+        if: steps.publish.outputs.published_count != '0' && env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_PROJECT_NAME: 'myblog'
+        run: |
+          if [ -n "$CF_PROJECT_NAME" ]; then
+            npx --yes wrangler pages deploy . --project-name="$CF_PROJECT_NAME" --branch="main"
+          fi

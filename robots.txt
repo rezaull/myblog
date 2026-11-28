@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /cms-bridge/
+
+Sitemap: https://myblog.pages.dev/sitemap.xml
