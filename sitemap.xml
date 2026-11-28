@@ -2,9 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://myblog-6iw.pages.dev/</loc>
-    <lastmod>2026-11-28T02:59:44.031Z</lastmod>
+    <lastmod>2026-11-28T03:17:26.130Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://myblog-6iw.pages.dev/articles/3-best-rules-for-buying-reliable-home-meat-mixer/</loc>
+    <lastmod>2026-11-28T03:17:26.084Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://myblog-6iw.pages.dev/articles/3-smart-rules-for-buying-reliable-home-meat-mixer/</loc>
+    <lastmod>2026-11-28T03:02:09.520Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://myblog-6iw.pages.dev/articles/3-smart-rules-for-buying-reliable-home-meat-grinder/</loc>
@@ -26,7 +38,7 @@
   </url>
   <url>
     <loc>https://myblog-6iw.pages.dev/category/guides-how-to/</loc>
-    <lastmod>2026-11-28T02:59:44.031Z</lastmod>
+    <lastmod>2026-11-28T03:17:26.130Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
