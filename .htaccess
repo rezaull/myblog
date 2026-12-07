@@ -10,6 +10,14 @@
   # Allow directory index
   DirectoryIndex index.html
 
+  # Live Traffic Telemetry API for Hostinger / Apache
+  RewriteRule ^api/ez-track/?$ /ez-stats.php?action=track [QSA,L]
+  RewriteRule ^api/ez-stats/?$ /ez-stats.php?action=stats [QSA,L]
+
+  # Clean /stats and /statistics URL Rewrites
+  RewriteRule ^stats/?$ /stats/index.html [L]
+  RewriteRule ^statistics/?$ /statistics/index.html [L]
+
   # Category URL Rewrites: /category/{slug}/ or /category/{slug} -> /category/{slug}/index.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
