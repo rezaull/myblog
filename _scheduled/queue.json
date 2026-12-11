@@ -1,23 +1,5 @@
 [
   {
-    "id": "95f184ff-4703-4b74-a742-099f67006cf6",
-    "slug": "product-review-methodology",
-    "title": "Product Review Methodology Tips and Best Practices",
-    "category": "",
-    "url": "https://myblog-6iw.pages.dev/articles/product-review-methodology/",
-    "publishAt": "2026-12-11T06:35:23.000Z",
-    "queuedAt": "2026-12-11T03:44:02.329Z"
-  },
-  {
-    "id": "bc588a35-ff25-4a3a-8fa8-8fcb13f53042",
-    "slug": "buying-guide",
-    "title": "Buying Guide Buying Guide and Tips",
-    "category": "",
-    "url": "https://myblog-6iw.pages.dev/articles/buying-guide/",
-    "publishAt": "2026-12-11T08:45:27.000Z",
-    "queuedAt": "2026-12-11T03:44:40.963Z"
-  },
-  {
     "id": "28acae97-e7f8-4c0f-8eda-4e139393ff99",
     "slug": "product-comparison-guide",
     "title": "Product Comparison Guide How to Evaluate Competing Options",
